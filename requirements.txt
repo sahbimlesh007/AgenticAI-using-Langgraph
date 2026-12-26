@@ -7,3 +7,5 @@ ipykernel
 python-dotenv
 langchain-groq
 langchain-tavily
+
+rich
